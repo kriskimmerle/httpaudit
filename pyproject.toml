@@ -1,0 +1,41 @@
+[project]
+name = "httpaudit"
+version = "1.0.0"
+description = "HTTP Client Code Auditor — static analysis for Python HTTP code. Zero dependencies."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Kris Kimmerle"}]
+keywords = ["http", "requests", "httpx", "linter", "security", "static-analysis", "timeout", "audit"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Software Development :: Testing",
+    "Topic :: Security",
+]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/kriskimmerle/httpaudit"
+Repository = "https://github.com/kriskimmerle/httpaudit"
+Issues = "https://github.com/kriskimmerle/httpaudit/issues"
+
+[project.scripts]
+httpaudit = "httpaudit:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["httpaudit"]
